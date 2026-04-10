@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d1117; 
+    color: #e6edf3;
+    padding: 40px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 0 auto; 
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px; 
+    color: #3fb950; 
+}
+
+.ficha {
+    background-color: #161b22;
+    border: 2px solid #30363d; 
+    padding: 25px;             
+    margin-bottom: 35px;      
+    width: 60%;               
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: block;      
+}
+
+.ficha h2 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+
+.ficha--izquierda {
+    margin-right: auto;
+    border-color: #3fb950; 
+}
+.ficha--izquierda h2 {
+    color: #3fb950;
+}
+
+
+.ficha--centro {
+    margin-left: auto;
+    margin-right: auto;
+    border-color: #f2cc60; 
+}
+.ficha--centro h2 {
+    color: #f2cc60;
+}
+
+
+.ficha--derecha {
+    margin-left: auto;
+    border-color: #2188ff; 
+}
+.ficha--derecha h2 {
+    color: #2188ff;
+}
+.ficha:hover {
+    transform: scale(1.02); 
+    filter: brightness(1.2);
+}
+
